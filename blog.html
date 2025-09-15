@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog | My Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="main-header">
+        <h1 class="logo">My Portfolio</h1>
+        <nav>
+            <ul class="nav-list">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="page-container blog-page">
+        <aside class="sidebar blog-list">
+            <h2>Blog Yazıları</h2>
+            <ul id="post-list">
+            </ul>
+        </aside>
+
+        <main class="content-area blog-content">
+        <article>
+            <h2 id="post-title"></h2>
+            <div id="post-body"></div>
+        </article>
+    </main>
+    </div>
+
+    <footer class="main-footer">
+        </footer>
+
+    <script src="script-blog.js"></script>
+    <script src="js/marked.umd.min.js"></script>
+</body>
+</html>

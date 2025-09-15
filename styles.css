@@ -1,0 +1,324 @@
+body {
+    background-color: #0A0A1C; /* Sonsuzluk boşluğu */
+    color: #E3EBFB; /* Açık mavi metin */
+    font-family: 'Courier New', monospace;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+/* Ana Başlık ve Navigasyon */
+.main-header {
+    background-color: rgba(10, 10, 28, 0.7);
+    text-align: center;
+    border-bottom: 2px solid #4B7EF3; /* Elektrik mavisi alt çizgi */
+}
+
+.logo {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 2em;
+    color: #4B7EF3; /* Ana mavi vurgu */
+    text-shadow: 2px 2px #8ABFFF; /* Açık mavi gölge */
+}
+
+.nav-list {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.nav-list a {
+    color: #8ABFFF; /* Açık mavi link rengi */
+    text-decoration: none;
+    text-transform: uppercase;
+    transition: color 0.3s;
+}
+
+.nav-list a:hover {
+    color: #4B7EF3; /* Vurgulu hover efekti */
+    text-shadow: 0 0 5px #4B7EF3;
+}
+
+/* İçerik Alanı */
+.content-area {
+    max-width: 1600px;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: rgba(10, 10, 28, 0.5);
+    border: 1px solid #4B7EF3;
+    box-shadow: 0 0 15px rgba(75, 126, 243, 0.5);
+    min-height: calc(100vh - 250px);
+}
+
+/* Anasayfaya özel düzenlemeler */
+.home-page {
+    display: flex;
+    flex-direction: column; /* Öğeleri alt alta sırala */
+    justify-content: center; /* Dikeyde ortala */
+    align-items: center; /* Yatayda ortala */
+}
+
+/* Blog sayfasına özel düzenlemeler */
+.blog-page {
+    display: flex;
+    flex-direction: row; /* Öğeleri yan yana sırala */
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.blog-page .sidebar {
+    width: 30%;
+    padding-right: 20px;
+}
+
+.blog-page .main-content {
+    width: 70%;
+}
+/* Terminal Pencereliği */
+.terminal-window {
+    background-color: #0A0A1C;
+    border: 1px solid #4B7EF3;
+    border-radius: 8px;
+    box-shadow: 0 0 20px rgba(75, 126, 243, 0.5);
+    width: 90%;
+    max-width: 700px;
+    margin: 40px auto;
+    font-family: 'Courier New', monospace;
+    color: #E3EBFB;
+    padding: 10px;
+}
+
+/* Terminal Başlık Çubuğu */
+.terminal-header {
+    display: flex;
+    gap: 8px;
+    padding: 8px;
+    border-bottom: 1px solid #4B7EF3;
+    margin-bottom: 10px;
+}
+
+/* Butonlar */
+.button {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+}
+
+.red {
+    background-color: #FF6666; /* Daha canlı kırmızı */
+}
+
+.yellow {
+    background-color: #FFE666; /* Daha canlı sarı */
+}
+
+.green {
+    background-color: #66FF66; /* Daha canlı yeşil */
+}
+
+/* Terminal İç Gövde */
+.terminal-body {
+    padding: 15px;
+    min-height: 250px;
+     padding: 15px;
+    min-height: 250px;
+    
+    /* Yeni CSS kodları */
+    height: 400px; /* Terminale sabit bir yükseklik verir */
+    overflow-y: auto; /* Dikeyde taşan içeriğe scrollbar ekler */
+}
+
+/* Komut Satırı ve İmleç */
+.prompt {
+    /* İki seçenekten birini seçin: Mor veya Pembe */
+    color: #B485FF; /* Parlak Mor */
+    /* color: #FF85E1; */ /* Parlak Pembe */
+    
+}
+
+.blinking-cursor {
+    display: inline-block;
+    background-color: #4B7EF3;
+    width: 8px;
+    height: 1em;
+    vertical-align: middle;
+    margin-left: 5px;
+    animation: blink 1s step-end infinite;
+}
+
+@keyframes blink {
+    50% {
+        background-color: transparent;
+    }
+}
+
+.ls-output {
+    white-space: pre-line; /* Başlangıçtaki boşlukları korumaz */
+    text-indent: -1.5em; /* İkinci satırın girintisini kaldırır */
+    padding-left: 1.5em; /* Düzgün hizalama için sol boşluk ekler */
+}
+
+
+
+
+
+
+
+/* ------------------ */
+
+.intro-text {
+    text-align: start;
+    max-width: 1500px;
+    margin: 0 auto 10px;
+    padding: 8px;
+    background-color: rgba(10, 10, 28, 0.5);
+    border: 1px solid #4B7EF3;
+    box-shadow: 0 0 10px rgba(75, 126, 243, 0.5);
+}
+
+
+/* Tech Stack Container */
+.tech-stack-container {
+    position: relative;
+    width: 100%;
+    height: 600px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Her bir teknoloji kutusu (node) */
+.tech-node {
+    position: absolute;
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    background-color: rgba(10, 10, 28, 0.8);
+    border: 2px solid #4B7EF3;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #E3EBFB;
+    transition: transform 0.5s ease-in-out, box-shadow 0.3s ease;
+    cursor: pointer;
+    box-shadow: 0 0 10px rgba(75, 126, 243, 0.5);
+}
+
+.tech-node:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 20px #4B7EF3, 0 0 40px #4B7EF3;
+}
+
+.tech-node-title {
+    font-size: 1.2em;
+    font-weight: bold;
+    margin-bottom: 5px;
+    text-shadow: 1px 1px #8ABFFF;
+}
+
+.tech-node-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    font-size: 0.9em;
+}
+
+/* Teknolojileri birbirine bağlayan çizgiler (edges) */
+.tech-edge {
+    position: absolute;
+    background-color: #4B7EF3;
+    height: 2px;
+    transform-origin: 0 50%;
+    z-index: -1;
+    opacity: 0.7;
+    transition: opacity 0.5s ease-in-out;
+}
+
+/* Fareyle üzerine gelindiğinde çizgiyi vurgula */
+.tech-node:hover + .tech-edge {
+    opacity: 1;
+    box-shadow: 0 0 10px #4B7EF3;
+}
+
+
+
+
+
+/* ---------------------------------------------- */
+/* Blog Sayfası Özel Stilleri */
+/* Sayfa Konteyneri */
+.page-container {
+    max-width: 1800px;
+    margin: 40px auto;
+    display: flex;
+}
+
+/* Blog sayfasına özel düzenlemeler */
+.blog-page .sidebar {
+    width: 300px; /* Sidebar'ın genişliğini sabit tut */
+    height: fit-content;
+    padding: 15px;
+    background-color: rgba(10, 10, 28, 0.5);
+    border: 1px solid #4B7EF3;
+    box-shadow: 0 0 15px rgba(75, 126, 243, 0.5);
+}
+
+.blog-page .content-area {
+    background-color: rgba(10, 10, 28, 0.5);
+    border: 1px solid #4B7EF3;
+    box-shadow: 0 0 15px rgba(75, 126, 243, 0.5);
+    padding: 20px;
+    flex-grow: 1;
+}
+
+/* Blog yazısı için genişlik ayarı */
+.blog-content {
+    max-width: 1350px; /* Yazı alanı için daha fazla yer */
+    margin: 0 auto;
+}
+
+/* Diğer blog stilleri aynı kalacak */
+.sidebar h2 {
+    color: #4B7EF3;
+    border-bottom: 2px solid #4B7EF3;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+.blog-list li {
+    margin-bottom: 15px;
+}
+
+.blog-list a {
+    color: #8ABFFF;
+    text-decoration: none;
+    transition: color 0.3s, text-shadow 0.3s;
+}
+
+.blog-list a:hover {
+    color: #4B7EF3;
+    text-shadow: 0 0 5px #4B7EF3;
+}
+
+.main-content h1 {
+    color: #4B7EF3;
+    border-bottom: 2px solid #4B7EF3;
+    padding-bottom: 10px;
+}
+
+.main-content p {
+    color: #E3EBFB;
+}
+
+.main-content img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 20px 0;
+    border: 1px solid #4B7EF3;
+    box-shadow: 0 0 10px rgba(75, 126, 243, 0.5);
+}
